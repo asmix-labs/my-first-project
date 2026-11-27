@@ -18,6 +18,9 @@ def show_menu():
         "3. Show customers\n"
         "4. Show appointments\n"
         "5. Exit\n"
+        "6. Remove appointment\n"
+        "7. Edit appointment\n"
+        "8. Search appointment\n"
     )
 
     print("\033[93m_______________________________________\033[0m\n")
@@ -182,6 +185,15 @@ while True:
         case "5":
             print("Goodbye!")
             break
+
+        case "6":
+             remove_appointment()
+
+        case "7":
+             Edit_appointment() 
+
+        case "8":
+             Search_appointment()       
 
         case _:
             print("Invalid choice, try again.")
